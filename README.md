@@ -9,35 +9,20 @@
 ```text
 TRANSMISSION INTERCEPTÉE
 SOURCE ........ INCONNUE
-OBJET ......... CHALOUPE CREVETTE, 1 OCCUPANT
+OBJET ......... VAISSEAU TYPE CREVETTE
+OCCUPANT ...... AUCUN
 ÉTAT .......... COQUE ENDOMMAGÉE, INCENDIE À BORD
 MÉMOIRE ....... NON DISPONIBLE
+OBJECTIF ...... TROUVER L'ORIGINE DE L'ATTAQUE
+                DU VAISSEAU DE RECHERCHE
 ```
 
-Un vaisseau de recherche a été détruit. Une seule chose en est revenue : vous.
-
-Personne ne sait ce qui s'est passé. Vous non plus.
-Pour le découvrir, il faudra tenir : du carburant, un équipage, une coque plus solide. Puis aller plus loin, là où la carte s'arrête.
-
-**Extérieur** : esquiver, tirer. **Intérieur** : éteindre, réparer, répartir l'équipage. **Carte** : choisir sa route et son risque.
-
-```text
-SYSTÈMES
-PILOTAGE ....... esquive manuelle, tir sur cible
-DANGERS ........ astéroïdes, pirates,
-                 tempêtes ioniques, anomalies
-VAISSEAU ....... 6 salles : pont, armes, boucliers,
-                 soins, cargo, moteur
-INCIDENTS ...... feux, brèches, fuites,
-                 surcharges, pannes
-ÉQUIPAGE ....... 4 membres max : mécano, pompier,
-                 canonnier, pilote
-NAVIGATION ..... carte de liaisons, un danger par
-                 route, renseignements parfois faux
-ÉCONOMIE ....... contrats, butin, carburant,
-                 réparations, atelier
-PROGRESSION .... 4 coques, de la Crevette au Léviathan
-```
+- **Piloter** à vue, entre astéroïdes, pirates et tempêtes.
+- **Tenir** un vaisseau debout quand tout brûle en même temps.
+- **Recruter** un équipage et lui confier les bonnes salles.
+- **Livrer** des contrats, choisir sa route, assumer le risque.
+- **Grandir** : de la Crevette à des coques bien plus grandes.
+- **Chercher** ce qui se cache au-delà de la carte.
 
 ```text
 FICHE TECHNIQUE
