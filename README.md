@@ -5,12 +5,13 @@
 ```
 ┌────────────────────────────────────────┐
 │                                        │
-│          p a s s e n g e r : z ø       │
+│      p a s s e n g e r : z e r ø       │
 │                                        │
-│   ·   ·  ✦   ·    ·   ·   ✦   ·   ·    │
+│      ·    ✦    ·     ·    ✦    ·       │
 │                                        │
-│      Quelque chose s'est réveillé      │
-│              à bord.                   │
+│ Tu t'es réveillé dans un vaisseau      │
+│ qui brûle. Personne n'est là pour      │
+│ te dire pourquoi.                      │
 │                                        │
 └────────────────────────────────────────┘
 ```
@@ -19,7 +20,6 @@
 ![Joueurs](https://img.shields.io/badge/JOUEURS-1-83c77a?style=flat-square&labelColor=05090b)
 ![Format](https://img.shields.io/badge/FORMAT-PORTRAIT-62c9d9?style=flat-square&labelColor=05090b)
 ![Son](https://img.shields.io/badge/SON-RECOMMANDÉ-a98ee8?style=flat-square&labelColor=05090b)
-![Écran](https://img.shields.io/badge/ÉCRAN-CATHODIQUE-668783?style=flat-square&labelColor=05090b)
 
 <br>
 
@@ -27,78 +27,75 @@
 
 ---
 
-## ▌ SYNOPSIS
+## ▌ L'HISTOIRE
 
-Une chaloupe cabossée.
-Une soute qui brûle.
-Un carburant qui ne durera pas.
+Tu te réveilles dans une chaloupe qui perd son air.
+Un début d'incendie dans la soute, un réservoir à moitié vide,
+et personne pour t'expliquer ce qui s'est passé.
 
-Vous ne savez pas qui vous êtes.
-Vous ne savez pas pourquoi vous êtes là.
-Vous savez seulement qu'un vaisseau a cessé d'émettre,
-et que ce n'est peut-être pas un hasard.
+Tu ne te souviens de rien. Et quelqu'un, quelque part,
+n'avait peut-être pas envie que tu te souviennes.
 
-**Livrez. Réparez. Survivez.**
-
-*Certaines réponses valent d'être cherchées.
-Pas toutes.*
+Alors tu fais ce qu'on fait quand on n'a pas le choix :
+tu trouves du travail. Des colis à livrer, de quoi payer le carburant,
+quelques bras pour t'aider à tenir. Le reste, tu verras après.
 
 ---
 
-## ▌ AU PROGRAMME
+## ▌ CE QUE TU VAS FAIRE
 
 ```
- ▸ PILOTER     Esquivez. Tirez. Priez.
- ▸ RÉPARER     Tout brûle, tout fuit, tout lâche.
- ▸ RECRUTER    Chacun sa spécialité.
- ▸ LIVRER      Des routes que personne n'aime.
- ▸ GRANDIR     De la Crevette à… à vous de voir.
- ▸ ÉCOUTER     Peu de mots. Beaucoup de silence.
+ ▸ PILOTER    Du bout du doigt, entre les cailloux
+              et les pirates.
+
+ ▸ RÉPARER    Ça va brûler. Rarement au bon moment.
+
+ ▸ RECRUTER   Un mécano, un canonnier... Ils ne
+              viennent pas pour rien.
+
+ ▸ LIVRER     Des colis fragiles, des routes douteuses,
+              une prime si tout arrive entier.
+
+ ▸ GRANDIR    Cette chaloupe n'a pas vocation à le rester.
+
+ ▸ COMPRENDRE Plus tard. Si tu tiens jusque-là.
 ```
 
 ---
 
-## ▌ CARACTÉRISTIQUES
+## ▌ EN BREF
 
 |   |   |
 |---|---|
-| **Genre** | Gestion de vaisseau · Survie · Mystère |
+| **Genre** | Gestion de vaisseau, survie, mystère |
 | **Style** | Pixel art sombre, écran à tube cathodique |
-| **Son** | 100 % synthétisé, zéro fichier audio |
-| **Durée de vie** | Le temps que dure votre carburant |
+| **Son** | Entièrement synthétisé, aucun fichier audio |
+| **Durée de vie** | Tant qu'il reste du carburant |
 | **Langue** | Français |
 
 ---
 
-## ▌ CONFIGURATION REQUISE
+## ▌ CONFIGURATION
 
 ```
- MINIMUM        Un navigateur. Un pouce.
- RECOMMANDÉ     Un téléphone. Le noir. Des écouteurs.
+ MINIMUM        Un navigateur et un pouce.
+ RECOMMANDÉ     Un téléphone, des écouteurs, la lumière éteinte.
  INSTALLATION   Aucune. Un seul fichier HTML.
 ```
 
 ---
 
-## ▌ LANCER
+## ▌ JOUER
 
-Ouvrez le fichier HTML dans votre navigateur,
-de préférence sur mobile, en portrait.
-
-Touchez l'écran pour démarrer.
-
-Le reste vous regarde.
+Ouvre le fichier dans ton navigateur, en portrait,
+de préférence sur mobile. Touche l'écran pour démarrer.
 
 ---
 
 <div align="center">
 
-<sub>*Vibecoded · un seul fichier · 2026*</sub>
+<sub>Un jeu vibecodé en un seul fichier · 2026</sub>
 <br>
 <sub>© ThibaudDps</sub>
-
-<br>
-
-`ø`
 
 </div>
