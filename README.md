@@ -14,7 +14,10 @@ OBJET ......... CHALOUPE CREVETTE, 1 OCCUPANT
 MÉMOIRE ....... NON DISPONIBLE
 ```
 
-Seul.e rescapé.e d'un vaisseau de recherche maintenant détruit, vous devez faire la lumière sur cet événement tragique. Pour cela, il vous faudra survivre et évoluer afin d'atteindre les secteurs où se cachent les réponses.
+Un vaisseau de recherche a été détruit. Une seule chose en est revenue : vous.
+
+Personne ne sait ce qui s'est passé. Vous non plus.
+Pour le découvrir, il faudra tenir : du carburant, un équipage, une coque plus solide. Puis aller plus loin, là où la carte s'arrête.
 
 **Extérieur** : esquiver, tirer. **Intérieur** : éteindre, réparer, répartir l'équipage. **Carte** : choisir sa route et son risque.
 
