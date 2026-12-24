@@ -17,13 +17,28 @@ OBJECTIF ...... TROUVER L'ORIGINE DE L'ATTAQUE
                 DU VAISSEAU DE RECHERCHE
 ```
 
-Devenez pilote d'un vaisseau aux confins de l'espace.
-
-Affrontez ses innombrables dangers et maintenez votre frégate à flot grâce à des spécialistes triés sur le volet.
-
-Dans un monde où c'est chacun pour soi, votre survie dépendra de votre sens des affaires et de votre goût du risque.
-
-Évoluez pour relever les défis à venir, et découvrez ce qui subsiste par-delà les frontières stellaires.
+```text
+MESSAGE INTERCEPTÉ
+FRÉQUENCE ...... NON IDENTIFIÉE
+CHIFFREMENT .... AUCUN
+--------------------------------------------------
+> DEVENEZ PILOTE D'UN VAISSEAU AUX CONFINS
+> DE L'ESPACE.
+>
+> AFFRONTEZ SES INNOMBRABLES DANGERS ET MAINTENEZ
+> VOTRE FRÉGATE À FLOT GRÂCE À DES SPÉCIALISTES
+> TRIÉS SUR LE VOLET.
+>
+> DANS UN MONDE OÙ C'EST CHACUN POUR SOI, VOTRE
+> SURVIE DÉPENDRA DE VOTRE SENS DES AFFAIRES ET
+> DE VOTRE GOÛT DU RISQUE.
+>
+> ÉVOLUEZ POUR RELEVER LES DÉFIS À VENIR, ET
+> DÉCOUVREZ CE QUI SUBSISTE PAR-DELÀ LES
+> FRONTIÈRES STELLAIRES.
+--------------------------------------------------
+FIN DE TRANSMISSION
+```
 
 ```text
 FICHE TECHNIQUE
