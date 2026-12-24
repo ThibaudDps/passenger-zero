@@ -17,12 +17,20 @@ OBJECTIF ...... TROUVER L'ORIGINE DE L'ATTAQUE
                 DU VAISSEAU DE RECHERCHE
 ```
 
-- **Piloter** à vue, entre astéroïdes, pirates et tempêtes.
-- **Tenir** un vaisseau debout quand tout brûle en même temps.
-- **Recruter** un équipage et lui confier les bonnes salles.
-- **Livrer** des contrats, choisir sa route, assumer le risque.
-- **Grandir** : de la Crevette à des coques bien plus grandes.
-- **Chercher** ce qui se cache au-delà de la carte.
+```text
+OPÉRATIONS
+PILOTAGE ....... esquiver à la main, tirer à vue.
+URGENCES ....... feux, brèches, pannes. tout lâche,
+                 rarement un à la fois.
+ÉQUIPAGE ....... chaque poste compte. chaque
+                 spécialiste aussi.
+CONTRATS ....... des cargaisons qui détestent les
+                 chocs. une prime à l'arrivée.
+ROUTES ......... un danger par liaison. à vous de
+                 choisir le risque.
+ÉVOLUTION ...... de la Crevette aux grandes coques.
+AU-DELÀ ........ la carte s'arrête. pas l'histoire.
+```
 
 ```text
 FICHE TECHNIQUE
