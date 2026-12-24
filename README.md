@@ -1,101 +1,55 @@
 <div align="center">
 
-<br>
+# passenger:zerø
 
-```
-┌────────────────────────────────────────┐
-│                                        │
-│      p a s s e n g e r : z e r ø       │
-│                                        │
-│      ·    ✦    ·     ·    ✦    ·       │
-│                                        │
-│ Tu t'es réveillé dans un vaisseau      │
-│ qui brûle. Personne n'est là pour      │
-│ te dire pourquoi.                      │
-│                                        │
-└────────────────────────────────────────┘
-```
-
-![Plateforme](https://img.shields.io/badge/PLATEFORME-NAVIGATEUR-e4b75c?style=flat-square&labelColor=05090b)
-![Joueurs](https://img.shields.io/badge/JOUEURS-1-83c77a?style=flat-square&labelColor=05090b)
-![Format](https://img.shields.io/badge/FORMAT-PORTRAIT-62c9d9?style=flat-square&labelColor=05090b)
-![Son](https://img.shields.io/badge/SON-RECOMMANDÉ-a98ee8?style=flat-square&labelColor=05090b)
-
-<br>
+*gestion de vaisseau · pixel art · navigateur*
 
 </div>
 
----
-
-## ▌ L'HISTOIRE
-
-Tu te réveilles dans une chaloupe qui perd son air.
-Un début d'incendie dans la soute, un réservoir à moitié vide,
-et personne pour t'expliquer ce qui s'est passé.
-
-Tu ne te souviens de rien. Et quelqu'un, quelque part,
-n'avait peut-être pas envie que tu te souviennes.
-
-Alors tu fais ce qu'on fait quand on n'a pas le choix :
-tu trouves du travail. Des colis à livrer, de quoi payer le carburant,
-quelques bras pour t'aider à tenir. Le reste, tu verras après.
-
----
-
-## ▌ CE QUE TU VAS FAIRE
-
-```
- ▸ PILOTER    Du bout du doigt, entre les cailloux
-              et les pirates.
-
- ▸ RÉPARER    Ça va brûler. Rarement au bon moment.
-
- ▸ RECRUTER   Un mécano, un canonnier... Ils ne
-              viennent pas pour rien.
-
- ▸ LIVRER     Des colis fragiles, des routes douteuses,
-              une prime si tout arrive entier.
-
- ▸ GRANDIR    Cette chaloupe n'a pas vocation à le rester.
-
- ▸ COMPRENDRE Plus tard. Si tu tiens jusque-là.
+```text
+TRANSMISSION INTERCEPTÉE
+SOURCE ........ INCONNUE
+OBJET ......... CHALOUPE CREVETTE, 1 OCCUPANT
+ÉTAT .......... COQUE ENDOMMAGÉE, INCENDIE À BORD
+MÉMOIRE ....... NON DISPONIBLE
 ```
 
----
+Seul.e rescapé.e d'un vaisseau de recherche maintenant détruit, vous devez faire la lumière sur cet événement tragique. Pour cela, il vous faudra survivre et évoluer afin d'atteindre les secteurs où se cachent les réponses.
 
-## ▌ EN BREF
+**Extérieur** : esquiver, tirer. **Intérieur** : éteindre, réparer, répartir l'équipage. **Carte** : choisir sa route et son risque.
 
-|   |   |
-|---|---|
-| **Genre** | Gestion de vaisseau, survie, mystère |
-| **Style** | Pixel art sombre, écran à tube cathodique |
-| **Son** | Entièrement synthétisé, aucun fichier audio |
-| **Durée de vie** | Tant qu'il reste du carburant |
-| **Langue** | Français |
-
----
-
-## ▌ CONFIGURATION
-
+```text
+SYSTÈMES
+PILOTAGE ....... esquive manuelle, tir sur cible
+DANGERS ........ astéroïdes, pirates,
+                 tempêtes ioniques, anomalies
+VAISSEAU ....... 6 salles : pont, armes, boucliers,
+                 soins, cargo, moteur
+INCIDENTS ...... feux, brèches, fuites,
+                 surcharges, pannes
+ÉQUIPAGE ....... 4 membres max : mécano, pompier,
+                 canonnier, pilote
+NAVIGATION ..... carte de liaisons, un danger par
+                 route, renseignements parfois faux
+ÉCONOMIE ....... contrats, butin, carburant,
+                 réparations, atelier
+PROGRESSION .... 4 coques, de la Crevette au Léviathan
 ```
- MINIMUM        Un navigateur et un pouce.
- RECOMMANDÉ     Un téléphone, des écouteurs, la lumière éteinte.
- INSTALLATION   Aucune. Un seul fichier HTML.
+
+```text
+FICHE TECHNIQUE
+GENRE .......... gestion de vaisseau, survie
+FORMAT ......... portrait, mobile d'abord
+JOUEURS ........ 1
+LANGUE ......... français
+DA ............. pixel art sombre, écran cathodique
+TECHNOLOGIE .... HTML unique, canvas 2D, 180×360,
+                 sans dépendance
+SON ............ synthèse Web Audio, aucun fichier
+ENTRÉES ........ tactile, souris compatible
+SAUVEGARDE ..... locale, à quai
 ```
 
----
+Ouvrir `index.html` dans un navigateur, en portrait, son activé.
 
-## ▌ JOUER
-
-Ouvre le fichier dans ton navigateur, en portrait,
-de préférence sur mobile. Touche l'écran pour démarrer.
-
----
-
-<div align="center">
-
-<sub>Un jeu vibecodé en un seul fichier · 2026</sub>
-<br>
-<sub>© ThibaudDps</sub>
-
-</div>
+<div align="center"><sub>© ThibaudDps · 2026</sub></div>
