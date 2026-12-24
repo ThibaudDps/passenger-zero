@@ -17,20 +17,13 @@ OBJECTIF ...... TROUVER L'ORIGINE DE L'ATTAQUE
                 DU VAISSEAU DE RECHERCHE
 ```
 
-```text
-OPÉRATIONS
-PILOTAGE ....... esquiver à la main, tirer à vue.
-URGENCES ....... feux, brèches, pannes. tout lâche,
-                 rarement un à la fois.
-ÉQUIPAGE ....... chaque poste compte. chaque
-                 spécialiste aussi.
-CONTRATS ....... des cargaisons qui détestent les
-                 chocs. une prime à l'arrivée.
-ROUTES ......... un danger par liaison. à vous de
-                 choisir le risque.
-ÉVOLUTION ...... de la Crevette aux grandes coques.
-AU-DELÀ ........ la carte s'arrête. pas l'histoire.
-```
+Devenez pilote d'un vaisseau aux confins de l'espace.
+
+Affrontez ses innombrables dangers et maintenez votre frégate à flot grâce à des spécialistes triés sur le volet.
+
+Dans un monde où c'est chacun pour soi, votre survie dépendra de votre sens des affaires et de votre goût du risque.
+
+Évoluez pour relever les défis à venir, et découvrez ce qui subsiste par-delà les frontières stellaires.
 
 ```text
 FICHE TECHNIQUE
