@@ -15,9 +15,7 @@ OCCUPANT ...... AUCUN
 MÉMOIRE ....... NON DISPONIBLE
 OBJECTIF ...... TROUVER L'ORIGINE DE L'ATTAQUE
                 DU VAISSEAU DE RECHERCHE
-```
 
-```text
 MESSAGE INTERCEPTÉ
 FRÉQUENCE ...... NON IDENTIFIÉE
 CHIFFREMENT .... AUCUN
@@ -38,9 +36,7 @@ CHIFFREMENT .... AUCUN
 > FRONTIÈRES STELLAIRES.
 --------------------------------------------------
 FIN DE TRANSMISSION
-```
 
-```text
 FICHE TECHNIQUE
 GENRE .......... gestion de vaisseau, survie
 FORMAT ......... portrait, mobile d'abord
@@ -53,7 +49,5 @@ SON ............ synthèse Web Audio, aucun fichier
 ENTRÉES ........ tactile, souris compatible
 SAUVEGARDE ..... locale, à quai
 ```
-
-Ouvrir `index.html` dans un navigateur, en portrait, son activé.
 
 <div align="center"><sub>© ThibaudDps · 2026</sub></div>
